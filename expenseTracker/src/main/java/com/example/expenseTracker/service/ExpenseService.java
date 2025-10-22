@@ -51,4 +51,6 @@ public class ExpenseService {
     public List<ExpenseModel> getByYear(int year) {
         return repository.findByYear(year);
     }
+
+    
 }
